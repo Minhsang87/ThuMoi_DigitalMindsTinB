@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thiệp mời lễ tốt nghiệp của Minh Sang</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,600&family=Jost:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  @font-face {
+    font-family: 'SVN-Archaic-1897';
+    src: url('SVN-Archaic-1897.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+  }
+
+  :root{
+    --bg-0:#06060A;
+    --bg-1:#0C0B14;
+    --panel:#121018;
+    --panel-2:#1B1826;
+    --gold:#CBA135;
+    --gold-light:#F1D488;
+    --gold-pale:#E9D9A8;
+    --wine:#7A2036;
+    --wine-light:#D9607A;
+    --text-light:#F5EEDD;
+    --text-muted:#ADA8C0;
+    --line:rgba(203,161,53,0.32);
+    --btn-text:#1B140A;
+  }
+
+  *{box-sizing:border-box;}
+
+  @keyframes twinkle{
+    0%,100%{ opacity:0.15; transform:scale(0.7); }
+    50%{ opacity:0.9; transform:scale(1.15); }
+  }
+
+  body{
+    margin:0;
+    padding:40px 16px 64px;
+    background:
+      radial-gradient(circle at 18% 12%, rgba(203,161,53,0.14), transparent 40%),
+      radial-gradient(circle at 85% 20%, rgba(122,32,54,0.20), transparent 42%),
+      radial-gradient(circle at 75% 92%, rgba(203,161,53,0.10), transparent 40%),
+      linear-gradient(165deg, var(--bg-1), var(--bg-0));
+    font-family:'Jost', sans-serif;
+    color:var(--text-light);
+    display:flex;
+    justify-content:center;
+    min-height:100vh;
+    position:relative;
+    overflow-x:hidden;
+  }
+
+  .sparkle-field{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:0;
+    overflow:hidden;
+  }
+  .sparkle{
+    position:absolute;
+    width:3px; height:3px;
+    border-radius:50%;
+    background:var(--gold-light);
+    box-shadow:0 0 6px 1px rgba(241,212,136,0.7);
+    animation:twinkle 3.6s ease-in-out infinite;
+  }
+
+  .stage{ position:relative; z-index:1; width:100%; display:flex; justify-content:center; }
+
+  /* ---------- CARD FRAME ---------- */
+  .card-shell{
+    width:100%;
+    max-width:566px;
+    position:relative;
+    border-radius:26px;
+    padding:2px;
+    background:linear-gradient(155deg, var(--gold), rgba(203,161,53,0.15) 30%, rgba(203,161,53,0.15) 70%, var(--gold));
+    box-shadow:0 40px 80px -30px rgba(0,0,0,0.85);
+  }
+
+  .card{
+    width:100%;
+    background:
+      radial-gradient(circle at 20% -10%, rgba(203,161,53,0.10), transparent 45%),
+      var(--panel);
+    border-radius:24px;
+    padding:46px 32px 34px;
+    position:relative;
+    overflow:hidden;
+  }
+
+  .card::before{
+    content:"";
+    position:absolute;
+    inset:11px;
+    border:1px solid rgba(203,161,53,0.4);
+    border-radius:16px;
+    pointer-events:none;
+  }
+
+  .corner{
+    position:absolute;
+    width:34px; height:34px;
+    z-index:2;
+    pointer-events:none;
+    opacity:0.9;
+  }
+  .corner svg{ width:100%; height:100%; }
+  .corner.tl{ top:16px; left:16px; }
+  .corner.tr{ top:16px; right:16px; transform:scaleX(-1); }
+  .corner.bl{ bottom:16px; left:16px; transform:scaleY(-1); }
+  .corner.br{ bottom:16px; right:16px; transform:scale(-1,-1); }
+
+  /* ---------- HERO ---------- */
+  .eyebrow{
+    text-align:center;
+    letter-spacing:0.36em;
+    font-size:11px;
+    font-weight:600;
+    color:var(--gold-light);
+    text-transform:uppercase;
+    margin:0 0 18px;
+  }
+
+  .portrait-frame{
+    width:118px;
+    height:118px;
+    border-radius:50%;
+    margin:0 auto 18px;
+    padding:4px;
+    background:conic-gradient(from 0deg, var(--gold), var(--gold-light), var(--wine-light), var(--gold));
+    position:relative;
+    z-index:1;
+  }
+  .portrait-img{
+    width:100%;
+    height:100%;
+    border-radius:50%;
+    object-fit:cover;
+    display:block;
+    background:var(--panel-2);
+    border:3px solid var(--panel);
+  }
+
+  .emblem{ display:flex; justify-content:center; margin-bottom:14px; }
+
+  h1{
+    font-family:'Cormorant Garamond', serif;
+    font-size:26px;
+    font-weight:600;
+    letter-spacing:0.2em;
+    text-transform:uppercase;
+    text-align:center;
+    margin:0 0 6px;
+    line-height:1.2;
+    background:linear-gradient(120deg, var(--gold-pale), var(--gold-light) 40%, var(--gold) 60%, var(--gold-pale));
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+  }
+
+  .subname{
+    text-align:center;
+    font-family:'Cormorant Garamond', serif;
+    font-weight:600;
+    font-size:46px;
+    color:var(--text-light);
+    margin:0 0 20px;
+    line-height:1.05;
+    text-shadow:0 0 30px rgba(203,161,53,0.25);
+  }
+
+  .invite-line{
+    text-align:center;
+    font-size:15px;
+    color:var(--text-muted);
+    margin:0 0 6px;
+  }
+  .invite-line .guest{
+    font-weight:600;
+    color:var(--gold-light);
+    border-bottom:1.5px solid var(--gold);
+    padding-bottom:1px;
+  }
+
+  .divider{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+    margin:28px 0;
+  }
+  .divider .line{ flex:1; height:1px; background:linear-gradient(90deg, transparent, var(--line), transparent); }
+  .divider .diamond{
+    width:7px; height:7px; background:var(--gold); transform:rotate(45deg); flex-shrink:0;
+    box-shadow:0 0 8px rgba(203,161,53,0.6);
+  }
+
+  .message{
+    font-family:'SVN-Archaic-1897', 'Cormorant Garamond', serif;
+    font-size:19px;
+    line-height:1.7;
+    color:var(--text-muted);
+    text-align:center;
+    padding:0 4px;
+  }
+  .message .drop{
+    font-size:42px;
+    font-weight:600;
+    color:var(--gold-light);
+    line-height:1;
+    padding-right:2px;
+    font-family:'Cormorant Garamond', serif;
+  }
+
+  /* ---------- TICKET INFO GRID ---------- */
+  .ticket{
+    position:relative;
+    background:var(--panel-2);
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:4px;
+  }
+  .ticket::before, .ticket::after{
+    content:"";
+    position:absolute;
+    width:22px; height:22px;
+    border-radius:50%;
+    background:var(--bg-0);
+    top:50%;
+    margin-top:-11px;
+    z-index:2;
+  }
+  .ticket::before{ left:-11px; }
+  .ticket::after{ right:-11px; }
+  @media (max-width:420px){
+    .ticket::before, .ticket::after{ display:none; }
+  }
+
+  .info-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    position:relative;
+  }
+  @media (max-width:420px){ .info-grid{ grid-template-columns:1fr; } }
+  .info-grid::before{
+    content:"";
+    position:absolute;
+    top:14px; bottom:14px; left:50%;
+    width:0;
+    border-left:1.5px dashed rgba(203,161,53,0.35);
+  }
+  @media (max-width:420px){
+    .info-grid::before{ display:none; }
+  }
+
+  .info-card{
+    background:transparent;
+    border:none;
+    border-radius:14px;
+    padding:20px 16px;
+    text-align:center;
+    cursor:pointer;
+    font-family:'Jost', sans-serif;
+    color:inherit;
+    width:100%;
+    min-height:176px;
+    transition:background 0.2s, transform 0.15s;
+  }
+  @media (max-width:420px){
+    .info-card{ border-bottom:1px dashed rgba(203,161,53,0.35); }
+    .info-card:last-child{ border-bottom:none; }
+  }
+  .info-card:hover{ background:rgba(203,161,53,0.07); transform:translateY(-2px); }
+  .info-card:active{ transform:translateY(0); }
+  .info-card .icon{
+    width:36px; height:36px;
+    margin:0 auto 12px;
+    color:var(--wine-light);
+  }
+  .info-card .label{
+    font-size:10.5px;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    color:var(--gold-light);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  .info-card .big{
+    font-family:'Cormorant Garamond', serif;
+    font-size:20px;
+    font-weight:600;
+    color:var(--text-light);
+    line-height:1.3;
+    margin-bottom:4px;
+  }
+  .info-card .small{
+    font-size:12.5px;
+    color:var(--text-muted);
+    line-height:1.5;
+  }
+  .info-card .hint{
+    display:inline-flex;
+    align-items:center;
+    gap:4px;
+    margin-top:12px;
+    font-size:11.5px;
+    font-weight:600;
+    color:var(--wine-light);
+  }
+  .info-card .hint svg{ width:12px; height:12px; }
+
+  /* ---------- BUTTONS ---------- */
+  .contact-row{
+    display:flex;
+    gap:12px;
+    margin-top:4px;
+  }
+  @media (max-width:420px){ .contact-row{ flex-direction:column; } }
+  .contact-btn{
+    flex:1;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:9px;
+    min-height:52px;
+    padding:14px 14px;
+    border-radius:14px;
+    border:1px solid transparent;
+    background:linear-gradient(135deg, var(--gold-light), var(--gold) 60%, #a9791f);
+    color:var(--btn-text);
+    text-decoration:none;
+    font-size:14px;
+    font-weight:600;
+    position:relative;
+    overflow:hidden;
+    transition:transform 0.15s, box-shadow 0.2s;
+    cursor:pointer;
+    font-family:'Jost', sans-serif;
+    box-shadow:0 12px 24px -12px rgba(203,161,53,0.5);
+  }
+  .contact-btn::after{
+    content:"";
+    position:absolute;
+    top:0; left:-60%;
+    width:40%; height:100%;
+    background:linear-gradient(120deg, transparent, rgba(255,255,255,0.5), transparent);
+    transform:skewX(-20deg);
+    transition:left 0.6s ease;
+  }
+  .contact-btn:hover::after{ left:130%; }
+  .contact-btn:hover{ transform:translateY(-2px); box-shadow:0 16px 28px -12px rgba(203,161,53,0.6); }
+  .contact-btn.secondary{
+    background:transparent;
+    border-color:var(--gold);
+    color:var(--text-light);
+    box-shadow:none;
+  }
+  .contact-btn svg{ width:17px; height:17px; flex-shrink:0; }
+
+  .section-label{
+    text-align:center;
+    font-size:10.5px;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    color:var(--gold-light);
+    font-weight:600;
+    margin:0 0 16px;
+  }
+
+  .rsvp label{
+    display:block;
+    font-size:12.5px;
+    color:var(--text-muted);
+    margin-bottom:6px;
+  }
+  .rsvp input[type="text"]{
+    width:100%;
+    min-height:50px;
+    padding:14px 15px;
+    border-radius:12px;
+    border:1px solid var(--line);
+    background:var(--panel-2);
+    font-family:'Jost', sans-serif;
+    font-size:15px;
+    color:var(--text-light);
+    margin-bottom:16px;
+  }
+  .rsvp input[type="text"]:focus{ outline:2px solid var(--gold); outline-offset:1px; }
+
+  .rsvp-choice{
+    display:flex;
+    gap:10px;
+    margin-bottom:18px;
+  }
+  @media (max-width:420px){ .rsvp-choice{ flex-direction:column; } }
+  .choice-btn{
+    flex:1;
+    min-height:50px;
+    padding:13px 12px;
+    border-radius:12px;
+    border:1px solid var(--line);
+    background:var(--panel-2);
+    font-family:'Jost', sans-serif;
+    font-size:13.5px;
+    font-weight:500;
+    color:var(--text-muted);
+    cursor:pointer;
+    transition:background 0.2s, border-color 0.2s, color 0.2s;
+  }
+  .choice-btn.selected{
+    background:var(--gold);
+    border-color:var(--gold);
+    color:var(--btn-text);
+  }
+  .choice-btn.selected.decline{
+    background:var(--wine);
+    border-color:var(--wine);
+    color:#FBF3EA;
+  }
+
+  .rsvp-msg{
+    text-align:center;
+    font-size:13px;
+    color:var(--gold-light);
+    margin-top:12px;
+  }
+
+  .closing{ text-align:center; margin-top:8px; }
+  .closing .lead{
+    font-size:13.5px;
+    color:var(--text-muted);
+    margin-bottom:6px;
+  }
+  .closing .strong{
+    font-family:'Cormorant Garamond', serif;
+    font-size:26px;
+    font-weight:600;
+    color:var(--wine-light);
+  }
+
+  .utility-row{
+    display:flex;
+    justify-content:center;
+    margin-top:30px;
+  }
+  .utility-btn{
+    background:transparent;
+    border:1px solid var(--gold);
+    border-radius:999px;
+    font-family:'Jost', sans-serif;
+    font-size:12.5px;
+    font-weight:500;
+    letter-spacing:0.06em;
+    color:var(--text-light);
+    cursor:pointer;
+    min-height:44px;
+    padding:10px 22px;
+    transition:background 0.2s, color 0.2s;
+  }
+  .utility-btn:hover{ background:var(--gold); color:var(--btn-text); }
+
+  /* ---------- MODALS ---------- */
+  .modal-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(6,6,10,0.72);
+    backdrop-filter:blur(2px);
+    display:none;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+    z-index:100;
+  }
+  .modal-overlay.open{ display:flex; }
+
+  .modal-shell{
+    width:100%;
+    max-width:420px;
+    border-radius:24px;
+    padding:2px;
+    background:linear-gradient(155deg, var(--gold), rgba(203,161,53,0.2) 40%, var(--gold));
+  }
+
+  .modal-panel{
+    width:100%;
+    max-height:86vh;
+    overflow-y:auto;
+    background:var(--panel);
+    border-radius:22px;
+    padding:30px 26px 26px;
+    position:relative;
+    box-shadow:0 30px 70px -20px rgba(0,0,0,0.8);
+  }
+
+  .modal-close{
+    position:absolute;
+    top:12px; right:12px;
+    width:40px; height:40px;
+    border-radius:50%;
+    border:1px solid var(--gold);
+    background:var(--panel-2);
+    color:var(--text-light);
+    font-size:20px;
+    line-height:1;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+
+  .modal-eyebrow{
+    text-align:center;
+    letter-spacing:0.28em;
+    font-size:10.5px;
+    font-weight:600;
+    color:var(--gold-light);
+    text-transform:uppercase;
+    margin:0 0 10px;
+  }
+  .modal-title{
+    font-family:'Cormorant Garamond', serif;
+    font-size:26px;
+    font-weight:600;
+    color:var(--text-light);
+    text-align:center;
+    margin:0 0 4px;
+  }
+  .modal-sub{
+    text-align:center;
+    font-size:13px;
+    color:var(--text-muted);
+    margin:0 0 20px;
+  }
+
+  /* ---------- HOURGLASS ---------- */
+  .medallion-wrap{ display:flex; flex-direction:column; align-items:center; }
+
+  .hourglass-halo{
+    position:relative;
+    width:126px; height:156px;
+    margin:0 auto 18px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .hourglass-halo::before{
+    content:"";
+    position:absolute;
+    inset:-16px;
+    border-radius:50%;
+    background:radial-gradient(circle, rgba(203,161,53,0.30), transparent 68%);
+    filter:blur(7px);
+  }
+  .hourglass{
+    width:98px; height:146px;
+    position:relative;
+    filter:drop-shadow(0 10px 16px rgba(0,0,0,0.55));
+    animation:hg-flip 12s ease-in-out infinite;
+    transform-origin:50% 50%;
+  }
+  .hg-frame{ fill:var(--gold); }
+  .hg-glass{ fill:rgba(255,255,255,0.05); stroke:var(--gold); stroke-width:2; }
+  .hg-sand{ fill:var(--gold-light); }
+  .sand-top{ transform-origin:50px 16px; animation:hg-drain 12s ease-in-out infinite; }
+  .sand-bottom{ transform-origin:50px 134px; animation:hg-fill 12s ease-in-out infinite; }
+  .sand-stream{ fill:var(--gold-light); animation:hg-stream 0.5s linear infinite; }
+
+  @keyframes hg-drain{
+    0%{ transform:scaleY(1); }
+    46%{ transform:scaleY(0.08); }
+    50%{ transform:scaleY(0.08); }
+    96%{ transform:scaleY(1); }
+    100%{ transform:scaleY(1); }
+  }
+  @keyframes hg-fill{
+    0%{ transform:scaleY(0.08); }
+    46%{ transform:scaleY(1); }
+    50%{ transform:scaleY(1); }
+    96%{ transform:scaleY(0.08); }
+    100%{ transform:scaleY(0.08); }
+  }
+  @keyframes hg-flip{
+    0%{ transform:rotate(0deg); }
+    45%{ transform:rotate(0deg); }
+    55%{ transform:rotate(180deg); }
+    95%{ transform:rotate(180deg); }
+    100%{ transform:rotate(360deg); }
+  }
+  @keyframes hg-stream{ 0%{ opacity:1; } 50%{ opacity:0.35; } 100%{ opacity:1; } }
+  @media (prefers-reduced-motion:reduce){
+    .sand-top, .sand-bottom, .sand-stream, .hourglass{ animation:none; }
+  }
+
+  .countdown-digits{
+    display:flex;
+    gap:8px;
+    justify-content:center;
+    margin-bottom:14px;
+  }
+  .digit-block{ text-align:center; min-width:48px; }
+  .digit-value{
+    font-family:'Space Mono', monospace;
+    font-size:23px;
+    font-weight:700;
+    color:var(--gold-light);
+    background:var(--panel-2);
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:8px 0;
+    text-shadow:0 0 10px rgba(203,161,53,0.35);
+  }
+  .digit-caption{
+    font-size:9.5px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--text-muted);
+    margin-top:5px;
+  }
+  .digit-sep{
+    align-self:flex-start;
+    font-family:'Space Mono', monospace;
+    font-size:19px;
+    color:var(--gold);
+    padding-top:8px;
+  }
+
+  .sound-toggle{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    margin:0 auto;
+    min-height:44px;
+    padding:10px 18px;
+    border-radius:999px;
+    border:1px solid var(--gold);
+    background:var(--panel-2);
+    color:var(--text-light);
+    font-size:12.5px;
+    cursor:pointer;
+  }
+  .sound-toggle[aria-pressed="true"]{ background:var(--gold); border-color:var(--gold); color:var(--btn-text); }
+  .sound-toggle svg{ width:15px; height:15px; }
+
+  .map-embed{
+    width:100%;
+    height:190px;
+    border-radius:12px;
+    overflow:hidden;
+    border:1px solid var(--line);
+    margin-bottom:16px;
+  }
+  .map-embed iframe{ width:100%; height:100%; border:0; display:block; }
+
+  @media print{
+    body{ background:#fff; padding:0; }
+    .sparkle-field{ display:none; }
+    .card-shell{ box-shadow:none; }
+    .utility-row{ display:none; }
+    .modal-overlay{ display:none !important; }
+  }
+</style>
+</head>
+<body>
+
+<div class="sparkle-field" id="sparkleField" aria-hidden="true"></div>
+
+<audio id="bgMusic" loop>
+    <source src="Falling You.mp3" type="audio/mpeg">
+</audio>
+
+<div class="stage">
+<div class="card-shell">
+<div class="card">
+
+  <div class="corner tl"><svg viewBox="0 0 34 34" fill="none"><path d="M2 20 V6 C2 3.8 3.8 2 6 2 H20" stroke="var(--gold)" stroke-width="1.6"/><path d="M2 12 C2 12 10 12 10 20" stroke="var(--gold)" stroke-width="1" opacity="0.6"/></svg></div>
+  <div class="corner tr"><svg viewBox="0 0 34 34" fill="none"><path d="M2 20 V6 C2 3.8 3.8 2 6 2 H20" stroke="var(--gold)" stroke-width="1.6"/><path d="M2 12 C2 12 10 12 10 20" stroke="var(--gold)" stroke-width="1" opacity="0.6"/></svg></div>
+  <div class="corner bl"><svg viewBox="0 0 34 34" fill="none"><path d="M2 20 V6 C2 3.8 3.8 2 6 2 H20" stroke="var(--gold)" stroke-width="1.6"/><path d="M2 12 C2 12 10 12 10 20" stroke="var(--gold)" stroke-width="1" opacity="0.6"/></svg></div>
+  <div class="corner br"><svg viewBox="0 0 34 34" fill="none"><path d="M2 20 V6 C2 3.8 3.8 2 6 2 H20" stroke="var(--gold)" stroke-width="1.6"/><path d="M2 12 C2 12 10 12 10 20" stroke="var(--gold)" stroke-width="1" opacity="0.6"/></svg></div>
+
+  <p class="eyebrow">Trân trọng kính mời · 2027</p>
+
+  <div class="portrait-frame">
+    <img class="portrait-img" src="anh-le-tot-nghiep.jpg" alt="Ảnh lễ tốt nghiệp của Minh Sang"
+         onerror="this.closest('.portrait-frame').style.display='none'">
+  </div>
+
+  <div class="emblem">
+    <svg width="86" height="60" viewBox="0 0 86 60" fill="none">
+      <path d="M8 30 C8 18 16 8 24 6 M4 34 C2 22 8 10 18 5" stroke="var(--gold)" stroke-width="1.3" opacity="0.75"/>
+      <ellipse cx="10" cy="12" rx="3.2" ry="1.8" fill="var(--gold)" transform="rotate(-35 10 12)" opacity="0.85"/>
+      <ellipse cx="6" cy="20" rx="3.4" ry="1.9" fill="var(--gold)" transform="rotate(-15 6 20)" opacity="0.85"/>
+      <ellipse cx="6" cy="29" rx="3.4" ry="1.9" fill="var(--gold)" transform="rotate(8 6 29)" opacity="0.85"/>
+      <ellipse cx="9" cy="37" rx="3.2" ry="1.8" fill="var(--gold)" transform="rotate(28 9 37)" opacity="0.85"/>
+      <path d="M78 30 C78 18 70 8 62 6 M82 34 C84 22 78 10 68 5" stroke="var(--gold)" stroke-width="1.3" opacity="0.75"/>
+      <ellipse cx="76" cy="12" rx="3.2" ry="1.8" fill="var(--gold)" transform="rotate(35 76 12)" opacity="0.85"/>
+      <ellipse cx="80" cy="20" rx="3.4" ry="1.9" fill="var(--gold)" transform="rotate(15 80 20)" opacity="0.85"/>
+      <ellipse cx="80" cy="29" rx="3.4" ry="1.9" fill="var(--gold)" transform="rotate(-8 80 29)" opacity="0.85"/>
+      <ellipse cx="77" cy="37" rx="3.2" ry="1.8" fill="var(--gold)" transform="rotate(-28 77 37)" opacity="0.85"/>
+      <path d="M43 4 L70 16 L43 28 L16 16 Z" fill="var(--panel-2)" stroke="var(--gold)" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M28 19.5 V32 C28 36 34.8 40 43 40 C51.2 40 58 36 58 32 V19.5" stroke="var(--gold)" stroke-width="1.6" fill="none"/>
+      <line x1="67" y1="17" x2="67" y2="33" stroke="var(--gold-light)" stroke-width="1.6"/>
+      <circle cx="67" cy="35.5" r="2.6" fill="var(--gold-light)"/>
+    </svg>
+  </div>
+
+  <p class="eyebrow" style="margin-bottom:6px;">Lễ Tốt Nghiệp</p>
+  <h1>Niên Khóa 2027</h1>
+  <p class="subname">Minh Sang</p>
+
+  <p class="invite-line">Thân mời <span class="guest">Digital Minds Tin B</span> đến tham dự</p>
+
+  <div class="divider"><span class="line"></span><span class="diamond"></span><span class="line"></span></div>
+
+  <p class="message">
+    <span class="drop">M</span>ỗi hành trình đều có một cột mốc đáng nhớ, và ngày tốt nghiệp chính là dấu son đẹp trong những năm tháng tuổi trẻ của Sang. Để khoảnh khắc ấy thêm ý nghĩa, Sang rất mong có sự hiện diện của bạn. Cảm ơn bạn đã luôn đồng hành, động viên và trở thành một phần trong hành trình này.
+  </p>
+
+  <div class="divider"><span class="line"></span><span class="diamond"></span><span class="line"></span></div>
+
+  <div class="ticket">
+    <div class="info-grid">
+      <button class="info-card" id="openTimeModal" type="button">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+        <p class="label">Thời gian</p>
+        <p class="big">23 · 07 · 2027</p>
+        <p class="small">Sáng Thứ Năm<br>10:00 – 12:00</p>
+        <span class="hint">Chạm để xem đếm ngược
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg>
+        </span>
+      </button>
+
+      <button class="info-card" id="openPlaceModal" type="button">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12Z"/><circle cx="12" cy="9" r="2.4"/></svg>
+        <p class="label">Địa điểm</p>
+        <p class="big">ĐH Sư phạm Tp.HCM</p>
+        <p class="small">280 An Dương Vương,<br>P. Chợ Quán, TP.HCM</p>
+        <span class="hint">Chạm để xem bản đồ
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg>
+        </span>
+      </button>
+    </div>
+  </div>
+
+  <div class="divider"><span class="line"></span><span class="diamond"></span><span class="line"></span></div>
+
+  <div class="contact-row">
+    <a class="contact-btn" href="mailto:truongminhsang001fff@gmail.com">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+      Email
+    </a>
+    <a class="contact-btn secondary" href="tel:+84902548091">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.7a2 2 0 0 1-.4 2.1L8 9.9a16 16 0 0 0 6 6l1.4-1.4a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.8 2Z"/></svg>
+      0902 548 091
+    </a>
+  </div>
+
+  <div class="divider"><span class="line"></span><span class="diamond"></span><span class="line"></span></div>
+
+  <div class="rsvp">
+    <p class="section-label">Xác nhận tham dự</p>
+    <label for="rsvpName">Họ và tên</label>
+    <input type="text" id="rsvpName" placeholder="Nhập họ và tên của bạn">
+    <div class="rsvp-choice">
+      <button type="button" class="choice-btn" data-value="yes">Có, tôi sẽ tham dự</button>
+      <button type="button" class="choice-btn" data-value="no">Xin phép vắng mặt</button>
+    </div>
+    <div class="contact-row">
+      <button type="button" class="contact-btn" id="rsvpSubmit" style="flex:1;">Gửi xác nhận</button>
+    </div>
+    <p class="rsvp-msg" id="rsvpMsg" hidden></p>
+  </div>
+
+  <div class="divider"><span class="line"></span><span class="diamond"></span><span class="line"></span></div>
+
+  <div class="closing">
+    <p class="lead">Sự hiện diện của bạn là niềm vinh hạnh và niềm vui lớn đối với Sang.</p>
+    <p class="strong">Trân trọng kính mời!</p>
+  </div>
+
+  <div class="utility-row">
+    <button class="utility-btn" id="printBtn" type="button">In / Lưu thành PDF</button>
+  </div>
+
+</div>
+</div>
+</div>
+
+<div class="modal-overlay" id="timeModalOverlay">
+ <div class="modal-shell">
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="timeModalTitle">
+    <button class="modal-close" id="closeTimeModal" aria-label="Đóng" type="button">&times;</button>
+    <p class="modal-eyebrow">Thời gian</p>
+    <p class="modal-title" id="timeModalTitle">23 · 07 · 2027</p>
+    <p class="modal-sub">Sáng Thứ Năm &middot; 10:00 – 12:00</p>
+
+    <div class="medallion-wrap">
+      <div class="hourglass-halo">
+        <svg class="hourglass" viewBox="0 0 100 150" aria-hidden="true">
+          <rect class="hg-frame" x="18" y="6" width="64" height="9" rx="3"/>
+          <rect class="hg-frame" x="18" y="135" width="64" height="9" rx="3"/>
+          <path class="hg-glass" d="M27 15 L73 15 L52 75 L73 135 L27 135 L48 75 Z" stroke-linejoin="round"/>
+          <clipPath id="hgTopClip"><path d="M27 15 L73 15 L52 75 L48 75 Z"/></clipPath>
+          <clipPath id="hgBottomClip"><path d="M48 75 L52 75 L73 135 L27 135 Z"/></clipPath>
+          <rect class="hg-sand sand-top" x="27" y="15" width="46" height="60" clip-path="url(#hgTopClip)"/>
+          <rect class="hg-sand sand-bottom" x="27" y="75" width="46" height="60" clip-path="url(#hgBottomClip)"/>
+          <rect class="sand-stream" x="49" y="72" width="2" height="6"/>
+        </svg>
+      </div>
+
+      <div class="countdown-digits">
+        <div class="digit-block"><div class="digit-value" id="cd-days">00</div><div class="digit-caption">Ngày</div></div>
+        <div class="digit-sep">:</div>
+        <div class="digit-block"><div class="digit-value" id="cd-hours">00</div><div class="digit-caption">Giờ</div></div>
+        <div class="digit-sep">:</div>
+        <div class="digit-block"><div class="digit-value" id="cd-minutes">00</div><div class="digit-caption">Phút</div></div>
+        <div class="digit-sep">:</div>
+        <div class="digit-block"><div class="digit-value" id="cd-seconds">00</div><div class="digit-caption">Giây</div></div>
+      </div>
+
+      <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M16 8a5 5 0 0 1 0 8"/></svg>
+        <span id="soundToggleLabel">Tắt tiếng đồng hồ</span>
+      </button>
+    </div>
+  </div>
+ </div>
+</div>
+
+<div class="modal-overlay" id="placeModalOverlay">
+ <div class="modal-shell">
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="placeModalTitle">
+    <button class="modal-close" id="closePlaceModal" aria-label="Đóng" type="button">&times;</button>
+    <p class="modal-eyebrow">Địa điểm</p>
+    <p class="modal-title" id="placeModalTitle">Đại học Sư phạm TP.HCM</p>
+    <p class="modal-sub">280 An Dương Vương, Phường Chợ Quán, TP.HCM</p>
+    <div class="map-embed">
+      <iframe id="mapFrame" src="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Bản đồ địa điểm tổ chức lễ tốt nghiệp"></iframe>
+    </div>
+    <a class="contact-btn" id="mapExternalLink" href="#" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12Z"/><circle cx="12" cy="9" r="2.4"/></svg>
+      Mở trong Google Maps
+    </a>
+  </div>
+ </div>
+</div>
+
+<script>
+  var CONTACT_EMAIL = "truongminhsang001fff@gmail.com";
+
+  var field = document.getElementById('sparkleField');
+  for(var i=0;i<16;i++){
+    var s = document.createElement('span');
+    s.className = 'sparkle';
+    s.style.left = (Math.random()*100) + '%';
+    s.style.top = (Math.random()*100) + '%';
+    s.style.animationDelay = (Math.random()*3.6) + 's';
+    s.style.opacity = '0';
+    field.appendChild(s);
+  }
+
+  const bgMusic = document.getElementById("bgMusic");
+  document.addEventListener("click", function () {
+      bgMusic.play().catch(() => {});
+  }, { once: true });
+
+  var TARGET = new Date("2027-07-23T10:00:00+07:00").getTime();
+  var tickOn = true;
+  var timeModalOpen = false;
+  var audioCtx = null;
+  var tickCount = 0;
+
+  function pad2(n){ return String(n).padStart(2,'0'); }
+
+  function playTick(){
+    if(!audioCtx) return;
+    var freq = (tickCount % 2 === 0) ? 640 : 480;
+    tickCount++;
+    var osc = audioCtx.createOscillator();
+    var gain = audioCtx.createGain();
+    osc.type = 'sine';
+    osc.frequency.value = freq;
+    gain.gain.setValueAtTime(0.0001, audioCtx.currentTime);
+    gain.gain.linearRampToValueAtTime(0.05, audioCtx.currentTime + 0.008);
+    gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 0.14);
+    osc.connect(gain).connect(audioCtx.destination);
+    osc.start();
+    osc.stop(audioCtx.currentTime + 0.15);
+  }
+
+  function updateCountdown(){
+    var now = Date.now();
+    var diff = Math.max(0, TARGET - now);
+    var d = Math.floor(diff / 86400000);
+    var h = Math.floor((diff / 3600000) % 24);
+    var m = Math.floor((diff / 60000) % 60);
+    var s = Math.floor((diff / 1000) % 60);
+    document.getElementById('cd-days').textContent = pad2(d);
+    document.getElementById('cd-hours').textContent = pad2(h);
+    document.getElementById('cd-minutes').textContent = pad2(m);
+    document.getElementById('cd-seconds').textContent = pad2(s);
+  }
+
+  updateCountdown();
+  setInterval(function(){
+    updateCountdown();
+    if(timeModalOpen && tickOn){
+      playTick();
+    }
+  }, 1000);
+
+  var soundToggle = document.getElementById('soundToggle');
+  var soundToggleLabel = document.getElementById('soundToggleLabel');
+  soundToggle.addEventListener('click', function(){
+    tickOn = !tickOn;
+    soundToggle.setAttribute('aria-pressed', tickOn ? 'true' : 'false');
+    soundToggleLabel.textContent = tickOn ? 'Tắt tiếng đồng hồ' : 'Bật tiếng đồng hồ';
+  });
+
+  var address = "Đại học Sư phạm Thành phố Hồ Chí Minh, 280 An Dương Vương, Phường Chợ Quán, Thành phố Hồ Chí Minh";
+  var mapsExternalUrl = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(address);
+  document.getElementById('mapExternalLink').href = mapsExternalUrl;
+  document.getElementById('mapFrame').src = "https://www.google.com/maps?q=" + encodeURIComponent(address) + "&output=embed";
+
+  function ensureAudio(){
+    if(!audioCtx){
+      var AC = window.AudioContext || window.webkitAudioContext;
+      audioCtx = new AC();
+    }
+    if(audioCtx.state === 'suspended') audioCtx.resume();
+  }
+
+  var timeOverlay = document.getElementById('timeModalOverlay');
+  document.getElementById('openTimeModal').addEventListener('click', function(){
+    ensureAudio();
+    timeModalOpen = true;
+    timeOverlay.classList.add('open');
+  });
+  function closeTimeModal(){
+    timeModalOpen = false;
+    timeOverlay.classList.remove('open');
+  }
+  document.getElementById('closeTimeModal').addEventListener('click', closeTimeModal);
+  timeOverlay.addEventListener('click', function(e){ if(e.target === timeOverlay) closeTimeModal(); });
+
+  var placeOverlay = document.getElementById('placeModalOverlay');
+  document.getElementById('openPlaceModal').addEventListener('click', function(){
+    placeOverlay.classList.add('open');
+  });
+  function closePlaceModal(){ placeOverlay.classList.remove('open'); }
+  document.getElementById('closePlaceModal').addEventListener('click', closePlaceModal);
+  placeOverlay.addEventListener('click', function(e){ if(e.target === placeOverlay) closePlaceModal(); });
+
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ closeTimeModal(); closePlaceModal(); }
+  });
+
+  var rsvpChoice = null;
+  var choiceButtons = document.querySelectorAll('.choice-btn');
+  choiceButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      choiceButtons.forEach(function(b){ b.classList.remove('selected','decline'); });
+      btn.classList.add('selected');
+      if(btn.dataset.value === 'no') btn.classList.add('decline');
+      rsvpChoice = btn.dataset.value;
+    });
+  });
+
+  document.getElementById('rsvpSubmit').addEventListener('click', function(){
+    var name = document.getElementById('rsvpName').value.trim();
+    var msg = document.getElementById('rsvpMsg');
+    if(!name){
+      msg.textContent = "Vui lòng nhập họ và tên.";
+      msg.hidden = false;
+      return;
+    }
+    if(!rsvpChoice){
+      msg.textContent = "Vui lòng chọn xác nhận tham dự.";
+      msg.hidden = false;
+      return;
+    }
+    var statusText = rsvpChoice === 'yes' ? 'sẽ tham dự' : 'không thể tham dự';
+    var subject = "Xac nhan tham du - " + name;
+    var body = "Ho va ten: " + name + "\nXac nhan: " + (rsvpChoice === 'yes' ? 'Se tham du' : 'Khong the tham du') + "\n\nLe tot nghiep Minh Sang - 23/07/2027, 10:00 - 12:00\nDia diem: " + address;
+    var mailto = "mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+    window.location.href = mailto;
+    msg.textContent = "Cảm ơn " + name + "! Bạn đã xác nhận " + statusText + ". Ứng dụng email của bạn sẽ mở để gửi xác nhận.";
+    msg.hidden = false;
+  });
+
+  document.getElementById('printBtn').addEventListener('click', function(){ window.print(); });
+</script>
+
+</body>
+</html>
